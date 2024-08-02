@@ -10,7 +10,7 @@ Conclusion : [prabhukedwar.In](https://prabhukedwar.in/) is fast emerging Spirit
 
 [1] <https://www.quora.com/unanswered/What-is-the-goal-of-PrabhuKedwar">
 
-[2] <https://webapps.aau.edu/analytics/?q=source&dimensions=ga%3AdeviceCategory%3ASmartphone%2COtherPhone%2CTablet%2CComputer">
+[2] <https://en.everybodywiki.com/Prabhu_ke_dwar">
 
 
 
